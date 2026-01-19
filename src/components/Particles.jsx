@@ -164,6 +164,7 @@ export const Particles = ({
   };
 
   const rgb = hexToRgb(color);
+  const rgba = `rgba(${rgb.join(", ")},`;
 
   const drawCircle = (circle, update = false) => {
     if (context.current) {
@@ -171,7 +172,7 @@ export const Particles = ({
       context.current.translate(translateX, translateY);
       context.current.beginPath();
       context.current.arc(x, y, size, 0, 2 * Math.PI);
-      context.current.fillStyle = `rgba(${rgb.join(", ")}, ${alpha})`;
+      context.current.fillStyle = `${rgba} ${alpha})`;
       context.current.fill();
       context.current.setTransform(dpr, 0, 0, dpr, 0, 0);
 
