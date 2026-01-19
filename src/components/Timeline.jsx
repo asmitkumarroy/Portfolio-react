@@ -11,8 +11,19 @@ export const Timeline = ({ data }) => {
     if (ref.current) {
       const rect = ref.current.getBoundingClientRect();
       setHeight(rect.height);
+
+      const observer = new ResizeObserver((entries) => {
+        for (const entry of entries) {
+          const rect = entry.target.getBoundingClientRect();
+          setHeight(rect.height);
+        }
+      });
+
+      observer.observe(ref.current);
+
+      return () => observer.disconnect();
     }
-  }, [ref]);
+  }, []);
 
   const { scrollYProgress } = useScroll({
     target: containerRef,
