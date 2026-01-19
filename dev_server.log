@@ -1,0 +1,354 @@
+
+> portfolio@0.0.0 dev
+> vite
+
+
+  VITE v6.1.1  ready in 826 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+3:41:04 PM [vite] (client) Pre-transform error: Failed to resolve import "./sections/navbar" from "src/App.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /app/src/App.jsx:2:19
+  16 |  }
+  17 |  import React from "react";
+  18 |  import Navbar from "./sections/navbar";
+     |                      ^
+  19 |  import Hero from "./sections/Hero";
+  20 |  import About from "./sections/About";
+3:41:05 PM [vite] (client) Pre-transform error: Failed to resolve import "../components/ParallaxBackground" from "src/sections/Hero.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /app/src/sections/Hero.jsx:3:31
+  18 |  import { Canvas, useFrame } from "@react-three/fiber";
+  19 |  import HeroText from "../components/HeroText";
+  20 |  import ParallaxBackground from "../components/ParallaxBackground";
+     |                                  ^
+  21 |  import { Astronaut } from "../components/Astronaut";
+  22 |  import { Float } from "@react-three/drei";
+3:41:05 PM [vite] (client) Pre-transform error: Failed to resolve import "../components/FrameWorks" from "src/sections/About.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /app/src/sections/About.jsx:5:27
+  20 |  import { Globe } from "../components/globe";
+  21 |  import CopyEmailButton from "../components/CopyEmailButton";
+  22 |  import { Frameworks } from "../components/FrameWorks";
+     |                              ^
+  23 |  const About = () => {
+  24 |    _s();
+3:41:05 PM [vite] Internal server error: Failed to resolve import "./sections/navbar" from "src/App.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /app/src/App.jsx:2:19
+  16 |  }
+  17 |  import React from "react";
+  18 |  import Navbar from "./sections/navbar";
+     |                      ^
+  19 |  import Hero from "./sections/Hero";
+  20 |  import About from "./sections/About";
+      at TransformPluginContext._formatLog (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:48670:41)
+      at TransformPluginContext.error (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:48667:16)
+      at normalizeUrl (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:46810:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:46929:37
+      at async Promise.all (index 4)
+      at async TransformPluginContext.transform (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:46856:7)
+      at async EnvironmentPluginContainer.transform (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:48465:18)
+      at async loadAndTransform (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:42166:27)
+      at async viteTransformMiddleware (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:43629:24)
+3:41:05 PM [vite] (client) Pre-transform error: Failed to resolve import "../components/ParallaxBackground" from "src/sections/Hero.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /app/src/sections/Hero.jsx:3:31
+  18 |  import { Canvas, useFrame } from "@react-three/fiber";
+  19 |  import HeroText from "../components/HeroText";
+  20 |  import ParallaxBackground from "../components/ParallaxBackground";
+     |                                  ^
+  21 |  import { Astronaut } from "../components/Astronaut";
+  22 |  import { Float } from "@react-three/drei";
+3:41:05 PM [vite] (client) Pre-transform error: Failed to resolve import "../components/FrameWorks" from "src/sections/About.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /app/src/sections/About.jsx:5:27
+  20 |  import { Globe } from "../components/globe";
+  21 |  import CopyEmailButton from "../components/CopyEmailButton";
+  22 |  import { Frameworks } from "../components/FrameWorks";
+     |                              ^
+  23 |  const About = () => {
+  24 |    _s();
+3:41:06 PM [vite] (client) Pre-transform error: Failed to resolve import "./sections/navbar" from "src/App.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /app/src/App.jsx:2:19
+  16 |  }
+  17 |  import React from "react";
+  18 |  import Navbar from "./sections/navbar";
+     |                      ^
+  19 |  import Hero from "./sections/Hero";
+  20 |  import About from "./sections/About";
+3:41:06 PM [vite] (client) Pre-transform error: Failed to resolve import "./sections/navbar" from "src/App.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /app/src/App.jsx:2:19
+  16 |  }
+  17 |  import React from "react";
+  18 |  import Navbar from "./sections/navbar";
+     |                      ^
+  19 |  import Hero from "./sections/Hero";
+  20 |  import About from "./sections/About";
+3:41:06 PM [vite] (client) Pre-transform error: Failed to resolve import "../components/ParallaxBackground" from "src/sections/Hero.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /app/src/sections/Hero.jsx:3:31
+  18 |  import { Canvas, useFrame } from "@react-three/fiber";
+  19 |  import HeroText from "../components/HeroText";
+  20 |  import ParallaxBackground from "../components/ParallaxBackground";
+     |                                  ^
+  21 |  import { Astronaut } from "../components/Astronaut";
+  22 |  import { Float } from "@react-three/drei";
+3:41:06 PM [vite] (client) Pre-transform error: Failed to resolve import "../components/FrameWorks" from "src/sections/About.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /app/src/sections/About.jsx:5:27
+  20 |  import { Globe } from "../components/globe";
+  21 |  import CopyEmailButton from "../components/CopyEmailButton";
+  22 |  import { Frameworks } from "../components/FrameWorks";
+     |                              ^
+  23 |  const About = () => {
+  24 |    _s();
+3:41:06 PM [vite] (client) Pre-transform error: Failed to resolve import "../components/ParallaxBackground" from "src/sections/Hero.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /app/src/sections/Hero.jsx:3:31
+  18 |  import { Canvas, useFrame } from "@react-three/fiber";
+  19 |  import HeroText from "../components/HeroText";
+  20 |  import ParallaxBackground from "../components/ParallaxBackground";
+     |                                  ^
+  21 |  import { Astronaut } from "../components/Astronaut";
+  22 |  import { Float } from "@react-three/drei";
+3:41:06 PM [vite] (client) Pre-transform error: Failed to resolve import "../components/FrameWorks" from "src/sections/About.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /app/src/sections/About.jsx:5:27
+  20 |  import { Globe } from "../components/globe";
+  21 |  import CopyEmailButton from "../components/CopyEmailButton";
+  22 |  import { Frameworks } from "../components/FrameWorks";
+     |                              ^
+  23 |  const About = () => {
+  24 |    _s();
+3:41:06 PM [vite] (client) Pre-transform error: Failed to resolve import "./sections/navbar" from "src/App.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /app/src/App.jsx:2:19
+  16 |  }
+  17 |  import React from "react";
+  18 |  import Navbar from "./sections/navbar";
+     |                      ^
+  19 |  import Hero from "./sections/Hero";
+  20 |  import About from "./sections/About";
+3:41:06 PM [vite] Internal server error: Failed to resolve import "./sections/navbar" from "src/App.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /app/src/App.jsx:2:19
+  16 |  }
+  17 |  import React from "react";
+  18 |  import Navbar from "./sections/navbar";
+     |                      ^
+  19 |  import Hero from "./sections/Hero";
+  20 |  import About from "./sections/About";
+      at TransformPluginContext._formatLog (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:48670:41)
+      at TransformPluginContext.error (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:48667:16)
+      at normalizeUrl (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:46810:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:46929:37
+      at async Promise.all (index 4)
+      at async TransformPluginContext.transform (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:46856:7)
+      at async EnvironmentPluginContainer.transform (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:48465:18)
+      at async loadAndTransform (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:42166:27)
+      at async viteTransformMiddleware (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:43629:24)
+3:41:06 PM [vite] (client) Pre-transform error: Failed to resolve import "../components/ParallaxBackground" from "src/sections/Hero.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /app/src/sections/Hero.jsx:3:31
+  18 |  import { Canvas, useFrame } from "@react-three/fiber";
+  19 |  import HeroText from "../components/HeroText";
+  20 |  import ParallaxBackground from "../components/ParallaxBackground";
+     |                                  ^
+  21 |  import { Astronaut } from "../components/Astronaut";
+  22 |  import { Float } from "@react-three/drei";
+3:41:06 PM [vite] (client) Pre-transform error: Failed to resolve import "../components/FrameWorks" from "src/sections/About.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /app/src/sections/About.jsx:5:27
+  20 |  import { Globe } from "../components/globe";
+  21 |  import CopyEmailButton from "../components/CopyEmailButton";
+  22 |  import { Frameworks } from "../components/FrameWorks";
+     |                              ^
+  23 |  const About = () => {
+  24 |    _s();
+3:41:53 PM [vite] Internal server error: Failed to resolve import "./sections/navbar" from "src/App.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /app/src/App.jsx:2:19
+  16 |  }
+  17 |  import React from "react";
+  18 |  import Navbar from "./sections/navbar";
+     |                      ^
+  19 |  import Hero from "./sections/Hero";
+  20 |  import About from "./sections/About";
+      at TransformPluginContext._formatLog (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:48670:41)
+      at TransformPluginContext.error (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:48667:16)
+      at normalizeUrl (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:46810:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:46929:37
+      at async Promise.all (index 4)
+      at async TransformPluginContext.transform (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:46856:7)
+      at async EnvironmentPluginContainer.transform (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:48465:18)
+      at async loadAndTransform (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:42166:27)
+      at async viteTransformMiddleware (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:43629:24)
+3:41:53 PM [vite] (client) Pre-transform error: Failed to resolve import "../components/ParallaxBackground" from "src/sections/Hero.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /app/src/sections/Hero.jsx:3:31
+  18 |  import { Canvas, useFrame } from "@react-three/fiber";
+  19 |  import HeroText from "../components/HeroText";
+  20 |  import ParallaxBackground from "../components/ParallaxBackground";
+     |                                  ^
+  21 |  import { Astronaut } from "../components/Astronaut";
+  22 |  import { Float } from "@react-three/drei";
+3:41:53 PM [vite] (client) Pre-transform error: Failed to resolve import "../components/FrameWorks" from "src/sections/About.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /app/src/sections/About.jsx:5:27
+  20 |  import { Globe } from "../components/globe";
+  21 |  import CopyEmailButton from "../components/CopyEmailButton";
+  22 |  import { Frameworks } from "../components/FrameWorks";
+     |                              ^
+  23 |  const About = () => {
+  24 |    _s();
+3:42:20 PM [vite] (client) page reload src/App.jsx
+3:42:28 PM [vite] (client) Pre-transform error: Failed to resolve import "../components/ParallaxBackground" from "src/sections/Hero.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /app/src/sections/Hero.jsx:3:31
+  18 |  import { Canvas, useFrame } from "@react-three/fiber";
+  19 |  import HeroText from "../components/HeroText";
+  20 |  import ParallaxBackground from "../components/ParallaxBackground";
+     |                                  ^
+  21 |  import { Astronaut } from "../components/Astronaut";
+  22 |  import { Float } from "@react-three/drei";
+3:42:28 PM [vite] (client) Pre-transform error: Failed to resolve import "../components/FrameWorks" from "src/sections/About.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /app/src/sections/About.jsx:5:27
+  20 |  import { Globe } from "../components/globe";
+  21 |  import CopyEmailButton from "../components/CopyEmailButton";
+  22 |  import { Frameworks } from "../components/FrameWorks";
+     |                              ^
+  23 |  const About = () => {
+  24 |    _s();
+3:42:28 PM [vite] Internal server error: Failed to resolve import "../components/ParallaxBackground" from "src/sections/Hero.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /app/src/sections/Hero.jsx:3:31
+  18 |  import { Canvas, useFrame } from "@react-three/fiber";
+  19 |  import HeroText from "../components/HeroText";
+  20 |  import ParallaxBackground from "../components/ParallaxBackground";
+     |                                  ^
+  21 |  import { Astronaut } from "../components/Astronaut";
+  22 |  import { Float } from "@react-three/drei";
+      at TransformPluginContext._formatLog (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:48670:41)
+      at TransformPluginContext.error (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:48667:16)
+      at normalizeUrl (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:46810:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:46929:37
+      at async Promise.all (index 5)
+      at async TransformPluginContext.transform (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:46856:7)
+      at async EnvironmentPluginContainer.transform (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:48465:18)
+      at async loadAndTransform (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:42166:27)
+      at async viteTransformMiddleware (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:43629:24)
+3:42:28 PM [vite] Internal server error: Failed to resolve import "../components/FrameWorks" from "src/sections/About.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /app/src/sections/About.jsx:5:27
+  20 |  import { Globe } from "../components/globe";
+  21 |  import CopyEmailButton from "../components/CopyEmailButton";
+  22 |  import { Frameworks } from "../components/FrameWorks";
+     |                              ^
+  23 |  const About = () => {
+  24 |    _s();
+      at TransformPluginContext._formatLog (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:48670:41)
+      at TransformPluginContext.error (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:48667:16)
+      at normalizeUrl (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:46810:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:46929:37
+      at async Promise.all (index 7)
+      at async TransformPluginContext.transform (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:46856:7)
+      at async EnvironmentPluginContainer.transform (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:48465:18)
+      at async loadAndTransform (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:42166:27)
+      at async viteTransformMiddleware (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:43629:24)
+3:43:11 PM [vite] Internal server error: Failed to resolve import "../components/FrameWorks" from "src/sections/About.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /app/src/sections/About.jsx:5:27
+  20 |  import { Globe } from "../components/globe";
+  21 |  import CopyEmailButton from "../components/CopyEmailButton";
+  22 |  import { Frameworks } from "../components/FrameWorks";
+     |                              ^
+  23 |  const About = () => {
+  24 |    _s();
+      at TransformPluginContext._formatLog (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:48670:41)
+      at TransformPluginContext.error (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:48667:16)
+      at normalizeUrl (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:46810:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:46929:37
+      at async Promise.all (index 7)
+      at async TransformPluginContext.transform (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:46856:7)
+      at async EnvironmentPluginContainer.transform (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:48465:18)
+      at async loadAndTransform (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:42166:27)
+      at async viteTransformMiddleware (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:43629:24)
+3:43:11 PM [vite] Internal server error: Failed to resolve import "../components/ParallaxBackground" from "src/sections/Hero.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /app/src/sections/Hero.jsx:3:31
+  18 |  import { Canvas, useFrame } from "@react-three/fiber";
+  19 |  import HeroText from "../components/HeroText";
+  20 |  import ParallaxBackground from "../components/ParallaxBackground";
+     |                                  ^
+  21 |  import { Astronaut } from "../components/Astronaut";
+  22 |  import { Float } from "@react-three/drei";
+      at TransformPluginContext._formatLog (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:48670:41)
+      at TransformPluginContext.error (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:48667:16)
+      at normalizeUrl (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:46810:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:46929:37
+      at async Promise.all (index 5)
+      at async TransformPluginContext.transform (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:46856:7)
+      at async EnvironmentPluginContainer.transform (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:48465:18)
+      at async loadAndTransform (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:42166:27)
+      at async viteTransformMiddleware (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:43629:24)
+3:43:30 PM [vite] (client) hmr update /src/App.jsx
+3:43:37 PM [vite] (client) Pre-transform error: Failed to resolve import "../components/FrameWorks" from "src/sections/About.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /app/src/sections/About.jsx:5:27
+  20 |  import { Globe } from "../components/globe";
+  21 |  import CopyEmailButton from "../components/CopyEmailButton";
+  22 |  import { Frameworks } from "../components/FrameWorks";
+     |                              ^
+  23 |  const About = () => {
+  24 |    _s();
+3:43:38 PM [vite] Internal server error: Failed to resolve import "../components/FrameWorks" from "src/sections/About.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /app/src/sections/About.jsx:5:27
+  20 |  import { Globe } from "../components/globe";
+  21 |  import CopyEmailButton from "../components/CopyEmailButton";
+  22 |  import { Frameworks } from "../components/FrameWorks";
+     |                              ^
+  23 |  const About = () => {
+  24 |    _s();
+      at TransformPluginContext._formatLog (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:48670:41)
+      at TransformPluginContext.error (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:48667:16)
+      at normalizeUrl (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:46810:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:46929:37
+      at async Promise.all (index 7)
+      at async TransformPluginContext.transform (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:46856:7)
+      at async EnvironmentPluginContainer.transform (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:48465:18)
+      at async loadAndTransform (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:42166:27)
+      at async viteTransformMiddleware (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:43629:24)
+3:44:20 PM [vite] Internal server error: Failed to resolve import "../components/FrameWorks" from "src/sections/About.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /app/src/sections/About.jsx:5:27
+  20 |  import { Globe } from "../components/globe";
+  21 |  import CopyEmailButton from "../components/CopyEmailButton";
+  22 |  import { Frameworks } from "../components/FrameWorks";
+     |                              ^
+  23 |  const About = () => {
+  24 |    _s();
+      at TransformPluginContext._formatLog (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:48670:41)
+      at TransformPluginContext.error (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:48667:16)
+      at normalizeUrl (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:46810:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:46929:37
+      at async Promise.all (index 7)
+      at async TransformPluginContext.transform (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:46856:7)
+      at async EnvironmentPluginContainer.transform (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:48465:18)
+      at async loadAndTransform (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:42166:27)
+      at async viteTransformMiddleware (file:///app/node_modules/vite/dist/node/chunks/dep-Cg8OuIew.js:43629:24)
+3:44:39 PM [vite] (client) hmr update /src/App.jsx
